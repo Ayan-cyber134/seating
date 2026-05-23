@@ -12,10 +12,10 @@ class Classroom:
     """
     def __init__(self, name="New Classroom", seat_capacity=2):
         self.name = name
-        self.seats: List[Tuple[float, float]] = []          # (x, y) canvas coordinates
-        self.students: List[str] = []                       # student names
-        self.assignment: Dict[int, List[int]] = {}          # seat_idx -> list of student indices
-        self.seat_capacity = seat_capacity                  # max students per seat
+        self.seats: List[Tuple[float, float]] = []          
+        self.students: List[str] = []                       
+        self.assignment: Dict[int, List[int]] = {} 
+        self.seat_capacity = seat_capacity                  
 
     def to_dict(self):
         return {
